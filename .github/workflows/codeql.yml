@@ -29,7 +29,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: github/codeql-action/init@95e58e9a2cdfd71adc6e0353d5c52f41a045d225 # v4.35.2
+      - uses: github/codeql-action/init@8aad20d150bbac5944a9f9d289da16a4b0d87c1e # v4.36.2
         if: ${{ !github.event.repository.private || vars.SHOPFLOW_ENABLE_CODE_SCANNING == 'true' }}
         with:
           languages: javascript-typescript
